@@ -308,7 +308,8 @@ CETV1,http://8.138.7.223/so/tool/live/20261111220552_00029.m3u8
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://183.237.95.108:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=0&authid=0
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-
+凤凰中文,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw
 凤凰资讯,http://zdxing.com:2222/fengshows-info.flv
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
