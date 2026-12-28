@@ -20,7 +20,41 @@ CCTV16,http://39.134.58.74/PLTV/88888888/224/3221226773/index.m3u8?icpid=8888888
 CCTV17,http://39.134.58.74/PLTV/88888888/224/3221226567/index.m3u8?#http://39.135.129.3/PLTV/88888888/224/3221226567/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.11_80&hms_devid=1524#http://39.134.61.219/PLTV/88888888/224/3221227216/index.m3u8
 CCTV5+,http://39.134.61.219/PLTV/88888888/224/3221227204/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227218/index.m3u8
 
-
+CCTV-1,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227574/index.m3u8?servicetype=1
+CCTV-1,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227714/index.m3u8?servicetype=1 
+CCTV-2,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227525/index.m3u8?servicetype=1 
+CCTV-2,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227558/index.m3u8?servicetype=1 
+CCTV-3,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227553/index.m3u8?servicetype=1 
+CCTV-3,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227437/index.m3u8?servicetype=1 
+CCTV-4,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227556/index.m3u8?servicetype=1 
+CCTV-4,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227419/index.m3u8?servicetype=1 
+CCTV-5,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227425/index.m3u8?servicetype=1 
+CCTV-5,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227522/index.m3u8?servicetype=1 
+CCTV-6,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227428/index.m3u8?servicetype=1 
+CCTV-6,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227422/index.m3u8?servicetype=1 
+CCTV-7,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227528/index.m3u8?servicetype=1 
+CCTV-8,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227431/index.m3u8?servicetype=1 
+CCTV-8,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227531/index.m3u8?servicetype=1 
+CCTV-9,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227434/index.m3u8?servicetype=1 
+CCTV-9,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227559/index.m3u8?servicetype=1
+CCTV-10,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227440/index.m3u8?servicetype=1 
+CCTV-10,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227562/index.m3u8?servicetype=1 
+CCTV-11,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227443/index.m3u8?servicetype=1 
+CCTV-11,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227537/index.m3u8?servicetype=1 
+CCTV-12,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227540/index.m3u8?servicetype=1 
+CCTV-12,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227543/index.m3u8?servicetype=1 
+CCTV-13,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227446/index.m3u8?servicetype=1 
+CCTV-13,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227449/index.m3u8?servicetype=1 
+CCTV-14,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227546/index.m3u8?servicetype=1 
+CCTV-14,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227452/index.m3u8?servicetype=1 
+CCTV-15,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227565/index.m3u8?servicetype=1 
+CCTV-15,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227549/index.m3u8?servicetype=1 
+CCTV-16,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227455/index.m3u8?servicetype=1 
+CCTV-16,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227709/index.m3u8?servicetype=1 
+CCTV-17,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227552/index.m3u8?servicetype=1 
+CCTV-17,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227568/index.m3u8?servicetype=1
+CCTV-5+,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227555/index.m3u8?servicetype=1 
+CCTV-5+,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227602/index.m3u8?servicetype=1
 
 
 CCTV1,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227637/index.m3u8
@@ -386,9 +420,7 @@ CCTV-17,http://k.061899.xyz/k.php?id=cctv17
 🍺🍺辽宁,#genre#
 辽宁卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227570/index.m3u8?servicetype=1
 辽宁卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227609/index.m3u8?servicetype=1 
-辽宁卫视,http://121.199.48.54/live1/jsbv2b.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
-辽宁卫视,http://121.199.48.54/live1/jsbv1.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
-辽宁卫视,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+
 辽宁卫视,http://39.134.58.74/PLTV/88888888/224/3221226425/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.5_80&hms_devid=1524.153&online=1729443969&vqe=3#http://39.135.129.3/PLTV/88888888/224/3221226425/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.11_80&hms_devid=1524#http://39.134.61.219/PLTV/88888888/224/3221227175/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227184/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227231/index.m3u8
 
 
