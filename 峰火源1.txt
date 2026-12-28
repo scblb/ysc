@@ -383,11 +383,12 @@ CCTV-17,http://k.061899.xyz/k.php?id=cctv17
 
 
 
-
-
-
-
 🍺🍺辽宁,#genre#
+辽宁卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227570/index.m3u8?servicetype=1
+辽宁卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227609/index.m3u8?servicetype=1 
+辽宁卫视,http://121.199.48.54/live1/jsbv2b.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+辽宁卫视,http://121.199.48.54/live1/jsbv1.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+辽宁卫视,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnwshd&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
 辽宁卫视,http://39.134.58.74/PLTV/88888888/224/3221226425/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.5_80&hms_devid=1524.153&online=1729443969&vqe=3#http://39.135.129.3/PLTV/88888888/224/3221226425/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.11_80&hms_devid=1524#http://39.134.61.219/PLTV/88888888/224/3221227175/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227184/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227231/index.m3u8
 
 
@@ -401,6 +402,25 @@ CCTV-17,http://k.061899.xyz/k.php?id=cctv17
 辽宁卫视,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227570/index.m3u8
 
 辽宁卫视,http://39.135.129.3/PLTV/88888888/224/3221226425/index.m3u8?icpid=88888888&from=19&ocs=2_39.135.129.11_80&hms_devid=1524
+
+辽宁都市,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227569/index.m3u8?servicetype=1 
+辽宁都市,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227639/index.m3u8?servicetype=1 
+辽宁北方,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227663/index.m3u8?servicetype=1 
+辽宁北方,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227551/index.m3u8?servicetype=1 
+辽宁生活,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227657/index.m3u8?servicetype=1 
+辽宁生活,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227560/index.m3u8?servicetype=1
+辽宁经济,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227666/index.m3u8?servicetype=1 
+辽宁经济,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227645/index.m3u8?
+辽宁公共,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227575/index.m3u8?servicetype=1 
+辽宁公共,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227658/index.m3u8?servicetype=1 
+辽宁影视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227651/index.m3u8?servicetype=1 
+辽宁影视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227652/index.m3u8?servicetype=1 
+辽宁教育青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227660/index.m3u8?servicetype=1 
+辽宁教育青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8?servicetype=1
+辽宁体育,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227654/index.m3u8?servicetype=1 
+辽宁体育,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227642/index.m3u8?
+
+
 辽宁经济,http://39.134.61.219/PLTV/88888888/224/3221227313/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227370/index.m3u8
 辽宁都市,http://39.134.61.219/PLTV/88888888/224/3221227326/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227265/index.m3u8
 辽宁青少,http://39.134.61.219/PLTV/88888888/224/3221227329/index.m3u8#http://39.134.61.219/PLTV/88888888/224/3221227339/index.m3u8
@@ -422,12 +442,52 @@ CCTV-17,http://k.061899.xyz/k.php?id=cctv17
 
 辽宁公共,http://36.129.58.53:8008/paiptv/LNGG.m3u8
 
-辽宁影视剧,http://36.129.58.53:8008/paiptv/LNYSJ.m3u8
+辽宁影视,http://36.129.58.53:8008/paiptv/LNYSJ.m3u8
 
 辽宁体育,http://36.129.58.53:8008/paiptv/LNTY.m3u8
 
 
 
+沈阳新闻,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227584/index.m3u8?servicetype=1 
+沈阳新闻,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227563/index.m3u8?servicetype=1 
+沈阳新闻,http://121.199.48.54/live1/lnsytv.m3u8?id=lnsyxw&usign=_-XdtVRBiOnJ1rkP2mOjAQ@@Referer=https://sjvue.yunshengjing.com/@@ 
+大连新闻综合,http://38.75.136.137:82/live2/lndltv.m3u8?id=lndltv1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+大连生活,http://38.75.136.137:82/live2/lndltv.m3u8?id=lndltv2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 大连生活,http://121.199.48.54/live1/tidenew.m3u8?id=lndltv2&usign=_-XdtVRBiOnJ1rkP2mOjAQ
+ 大连文体,http://38.75.136.137:82/live2/lndltv.m3u8?id=lndltv3&usign=_-XdtVRBiOnJ1rkP2mOjAQ 锦州新闻综合,https://srs.beijihainews.com.cn/video/jinzhou1/index.m3u8 
+锦州教育频道,https://srs.beijihainews.com.cn/video/jinzhou2/index.m3u8 
+铁岭综合频道,rtmp://50461.lssplay.aodianyun.com/tv_radio_50461/tv_channel_2584?auth_key=4851316755-0-0-b486a4484293605b3d71486762b44b0a 
+盘锦新闻综合,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8?servicetype=1 盘锦都市频道,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227659/index.m3u8?servicetype=1 
+辽阳新闻综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnlytv1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+辽阳社会生活,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnlytv2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+丹东新闻综合,http://121.199.48.54/live1/tianma.m3u8?ip=https://zhddapp.tianma3600.com&id=11&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+丹东新闻综合,http://59.47.133.234:64230/live 
+丹东生活频道,http://59.47.133.234:64231/live 
+抚顺教育频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnfstv3&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+营口新闻频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnyktv1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+营口辽河文化生活,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnyktv2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+朝阳新闻综合,http://38.75.136.137:82/live2/lncytv.m3u8?id=lncytv1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+朝阳教育频道,http://38.75.136.137:82/live2/lncytv.m3u8?id=lncytv2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+阜新新闻综合,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8?servicetype=1 
+阜新教育频道,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8?servicetype=1 
+法库新闻,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnsyfk1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+新民时政频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnsyxm1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+兴城综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnhldxc1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+彰武综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnfxzw1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+昌图综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lntlct1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+开原综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lntlky1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+西丰综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lntlxf1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+调兵山综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lntldbs1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+金普新闻综合,http://121.199.48.54/live1/ady.m3u8?id=lndljp1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+金普生活服务,http://121.199.48.54/live1/ady.m3u8?id=lndljp2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+庄河综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lndlzh1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+庄河综合频道,http://223.100.166.184:9090/hls/5T8gO1SYg/index.m3u8 
+瓦房店新闻综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lndlwfd1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+北票新闻综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lncybp1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+朝阳县综合,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lncycy1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+大洼综合频道,https://cp.dawawg.com/live/dawatv/hls.m3u8 
+东港新东港,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lndddg2&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+宽甸综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnddkd1&usign=_-XdtVRBiOnJ1rkP2mOjAQ 
+清原综合频道,kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnfsqy1&usign=_-XdtVRBiOnJ1rkP2mOjAQ
 
 🇭🇰港🇲🇴澳🇹🇼湾,#genre#
 
